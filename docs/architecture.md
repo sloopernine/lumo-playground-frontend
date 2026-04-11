@@ -1,0 +1,3 @@
+# Architecture
+
+Client-only SPA.
