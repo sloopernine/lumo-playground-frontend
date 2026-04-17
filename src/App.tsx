@@ -5,3 +5,5 @@ export default function App() {
 
 // theme toggle TBD
 
+// shortcut binding pending
+
